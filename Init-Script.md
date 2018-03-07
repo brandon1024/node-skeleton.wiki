@@ -1,4 +1,5 @@
 # Init Script
+```
 # Run once to set up the new project repository from the node-skeleton boilerplate
 # This was tested and works correctly. After doing an npm install, the server should start
 # without error.
@@ -24,3 +25,4 @@ git commit -m "Initial commit"
 
 git remote add origin $NEWREPOURL
 git push -u origin master
+```

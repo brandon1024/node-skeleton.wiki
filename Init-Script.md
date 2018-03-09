@@ -1,4 +1,3 @@
-# Init Script
 ```
 # Run once to set up the new project repository from the node-skeleton boilerplate
 # This was tested and works correctly. After doing an npm install, the server should start
